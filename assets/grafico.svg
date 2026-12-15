@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#f3e7d3"/>
+<text x="40" y="52" font-family="Georgia,serif" font-size="28" fill="#4a3220">ARA 624 · Anexos por escaninho</text>
+<text x="40" y="80" font-family="Georgia,serif" font-size="15" fill="#7a5c40">4 mensagens · 7 anexos · 367 bytes · 1 duplicado(s)</text>
+<text x="40" y="140" font-family="Georgia,serif" font-size="16" fill="#4a3220">Documentos</text>
+<rect x="190" y="120" width="460" height="28" fill="#e2d2b4"/>
+<rect x="190" y="120" width="460" height="28" fill="#b3543f"/>
+<text x="665" y="140" font-family="Georgia,serif" font-size="16" fill="#4a3220">3 · 235 B</text>
+<text x="40" y="192" font-family="Georgia,serif" font-size="16" fill="#4a3220">Planilhas</text>
+<rect x="190" y="172" width="460" height="28" fill="#e2d2b4"/>
+<rect x="190" y="172" width="153" height="28" fill="#3f7d4e"/>
+<text x="665" y="192" font-family="Georgia,serif" font-size="16" fill="#4a3220">1 · 54 B</text>
+<text x="40" y="244" font-family="Georgia,serif" font-size="16" fill="#4a3220">Imagens</text>
+<rect x="190" y="224" width="460" height="28" fill="#e2d2b4"/>
+<rect x="190" y="224" width="153" height="28" fill="#3f6391"/>
+<text x="665" y="244" font-family="Georgia,serif" font-size="16" fill="#4a3220">1 · 28 B</text>
+<text x="40" y="296" font-family="Georgia,serif" font-size="16" fill="#4a3220">Compactados</text>
+<rect x="190" y="276" width="460" height="28" fill="#e2d2b4"/>
+<rect x="190" y="276" width="153" height="28" fill="#7a5c2e"/>
+<text x="665" y="296" font-family="Georgia,serif" font-size="16" fill="#4a3220">1 · 26 B</text>
+<text x="40" y="348" font-family="Georgia,serif" font-size="16" fill="#4a3220">Áudio</text>
+<rect x="190" y="328" width="460" height="28" fill="#e2d2b4"/>
+<rect x="190" y="328" width="153" height="28" fill="#6b4e8e"/>
+<text x="665" y="348" font-family="Georgia,serif" font-size="16" fill="#4a3220">1 · 24 B</text>
+<text x="40" y="430" font-family="Georgia,serif" font-size="13" fill="#7a5c40">Gerado pelo próprio ara624 (comando grafico), a partir da caixa fictícia da demo.</text>
+</svg>
