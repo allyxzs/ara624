@@ -1,0 +1,91 @@
+From marina@exemplo.com Wed, 10 Dec 2026 09:00:00 -0300
+From: marina@exemplo.com
+Subject: Relatorio de dezembro
+Date: Wed, 10 Dec 2026 09:00:00 -0300
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="ara624-a"
+
+--ara624-a
+Content-Type: text/plain; charset=utf-8
+
+Segue o relatorio.
+--ara624-a
+Content-Type: application/pdf; name="relatorio-dezembro.pdf"
+Content-Disposition: attachment; filename="relatorio-dezembro.pdf"
+Content-Transfer-Encoding: base64
+
+JVBERi0xLjQKJSByZWxhdG9yaW8gbWVuc2FsIGZpY3RpY2lvIEFSQSA2MjQKY29udGV1ZG8gZGUg
+ZGVtb25zdHJhY2FvLCBzZW0gZGFkb3MgcmVhaXMuCg==
+--ara624-a
+Content-Type: text/csv; name="planilha-dezembro.csv"
+Content-Disposition: attachment; filename="planilha-dezembro.csv"
+Content-Transfer-Encoding: base64
+
+bWVzLHJlY2VpdGEsZGVzcGVzYQoyMDI2LTExLDEyMDAsODAwCjIwMjYtMTIsMTUwMCw5MDAK
+--ara624-a--
+
+From joao@exemplo.com Thu, 11 Dec 2026 10:30:00 -0300
+From: joao@exemplo.com
+Subject: Foto e copia do relatorio
+Date: Thu, 11 Dec 2026 10:30:00 -0300
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="ara624-b"
+
+--ara624-b
+Content-Type: text/plain; charset=utf-8
+
+Foto da visita e copia.
+--ara624-b
+Content-Type: image/png; name="foto-visita.png"
+Content-Disposition: attachment; filename="foto-visita.png"
+Content-Transfer-Encoding: base64
+
+iVBORw0KGgpmb3RvLWZpY3RpY2lhLWFyYTYyNA==
+--ara624-b
+Content-Type: application/pdf; name="relatorio-copia.pdf"
+Content-Disposition: attachment; filename="relatorio-copia.pdf"
+Content-Transfer-Encoding: base64
+
+JVBERi0xLjQKJSByZWxhdG9yaW8gbWVuc2FsIGZpY3RpY2lvIEFSQSA2MjQKY29udGV1ZG8gZGUg
+ZGVtb25zdHJhY2FvLCBzZW0gZGFkb3MgcmVhaXMuCg==
+--ara624-b--
+
+From equipe@exemplo.com Fri, 12 Dec 2026 14:00:00 -0300
+From: equipe@exemplo.com
+Subject: Backup e notas
+Date: Fri, 12 Dec 2026 14:00:00 -0300
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="ara624-c"
+
+--ara624-c
+Content-Type: text/plain; charset=utf-8
+
+Arquivos da semana.
+--ara624-c
+Content-Type: application/zip; name="backup-semana.zip"
+Content-Disposition: attachment; filename="backup-semana.zip"
+Content-Transfer-Encoding: base64
+
+UEsDBGJhY2t1cC1maWN0aWNpby1hcmE2MjQ=
+--ara624-c
+Content-Type: audio/mpeg; name="recado.mp3"
+Content-Disposition: attachment; filename="recado.mp3"
+Content-Transfer-Encoding: base64
+
+SUQzYXVkaW8tZmljdGljaW8tYXJhNjI0
+--ara624-c
+Content-Type: text/plain; name="notas-reuniao.txt"
+Content-Disposition: attachment; filename="notas-reuniao.txt"
+Content-Transfer-Encoding: base64
+
+Tm90YXMgZGEgcmV1bmlhbyBmaWN0aWNpYS4KUHJveGltbyBwYXNzbzogYXJxdWl2YXIgYW5leG9z
+Lgo=
+--ara624-c--
+
+From boletim@exemplo.com Sat, 13 Dec 2026 08:00:00 -0300
+From: boletim@exemplo.com
+Subject: Boletim sem anexo
+Date: Sat, 13 Dec 2026 08:00:00 -0300
+Content-Type: text/plain; charset=utf-8
+
+Nada anexado aqui.
